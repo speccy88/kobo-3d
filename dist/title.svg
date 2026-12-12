@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 708 163" role="img" aria-label="Kobo Deluxe 3D">
+<defs>
+ <linearGradient id="white" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".56" stop-color="#f5faff"/><stop offset=".57" stop-color="#d8e3ee"/><stop offset="1" stop-color="#fbfdff"/></linearGradient>
+ <linearGradient id="red" x2="0" y2="1"><stop stop-color="#ff9a42"/><stop offset=".52" stop-color="#ff6828"/><stop offset="1" stop-color="#fc4112"/></linearGradient>
+ <path id="o" d="M21 1H99L114 16V92L96 109H15L0 93V20ZM34 29L30 33V77L34 81H80L84 77V33L80 29Z" fill-rule="evenodd"/>
+</defs>
+<g transform="translate(26,1) skewX(-13)">
+<g fill="url(#white)">
+ <path d="M0 1H32V42H45L82 1H121L70 54L110 109H70L43 68H32V109H0Z"/>
+ <use href="#o" x="122"/>
+ <path fill-rule="evenodd" d="M248 1H347L363 16V42L351 54L363 66V94L348 109H248ZM279 26V43H327L331 39V30L327 26ZM279 66V84H328L332 80V70L328 66Z"/>
+ <use href="#o" x="376"/>
+</g>
+<g transform="translate(513,8) scale(.87)" fill="url(#red)">
+ <path d="M0 1H73L88 16V41L75 54L88 67V94L73 109H0V83H55L59 79V69L55 65H14V43H55L59 39V30L55 26H0Z"/>
+ <path d="M99 1H173L195 23V87L173 109H99ZM129 28V82H158L165 75V35L158 28Z" fill-rule="evenodd"/>
+</g>
+</g>
+<g transform="translate(7,131) skewX(-12)" fill="#ff622b">
+<path d="M0 10H141V14H0ZM148 0H157L147 24H138ZM163 0H172L162 24H153ZM178 0H187L177 24H168Z"/>
+<path transform="translate(670 24) rotate(180)" d="M0 10H141V14H0ZM148 0H157L147 24H138ZM163 0H172L162 24H153ZM178 0H187L177 24H168Z"/>
+<g transform="translate(218 0)" fill="#fff" fill-rule="evenodd">
+<path d="M0 0H19L25 6V18L19 24H0ZM6 5V19H16L19 16V8L16 5ZM43 0H66V5H49V9H64V14H49V19H66V24H43ZM85 0H91V19H106V24H85ZM124 0H130V17L132 19H141L143 17V0H149V20L145 24H128L124 20ZM166 0H174L181 8L188 0H196L185 12L196 24H188L181 16L174 24H166L177 12ZM212 0H235V5H218V9H233V14H218V19H235V24H212Z"/>
+</g></g></svg>
